@@ -12,8 +12,9 @@ const {
   R2_SECRET_ACCESS_KEY,
 } = process.env;
 
-const DEFAULT_MAX_FILE_SIZE = 10485760; // 10MB
-const MAX_IMAGE_SIZE = 5242880; // 5MB
+const DEFAULT_MAX_FILE_SIZE = 20971520; // 20MB
+const MAX_IMAGE_SIZE = 20971520; // 20MB
+const MAX_DOCUMENT_SIZE = 20971520; // 20MB - certificates, ID and insurance documents
 const MAX_VIDEO_SIZE = 104857600; // 100MB
 
 module.exports = {
@@ -45,9 +46,9 @@ module.exports = {
   },
   // File size limits by category (in bytes)
   maxFileSizeByCategory: {
-    image: MAX_IMAGE_SIZE, // 5MB
+    image: MAX_IMAGE_SIZE, // 20MB
     video: MAX_VIDEO_SIZE, // 100MB
-    document: MAX_IMAGE_SIZE, // 5MB
+    document: MAX_DOCUMENT_SIZE, // 20MB
   },
   // Storage paths
   storagePaths: {

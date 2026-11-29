@@ -28,8 +28,9 @@ export const ACCEPTED_IMAGE_MIME_TYPES = ['image/jpeg', 'image/jpg', 'image/png'
 export const ACCEPTED_IMAGE_TYPES = '.jpg,.jpeg,.png,.webp';
 
 // The presigned URL endpoint doesn't enforce a size limit, so the browser has
-// to. 5MB matches `maxFileSizeByCategory.document` in server/config/media.js.
-export const MAX_DOCUMENT_FILE_SIZE = 5 * 1024 * 1024;
+// to. 20MB matches `maxFileSizeByCategory` in server/config/media.js - scanned
+// certificates, multi-page PDFs and phone photos often go past 5MB.
+export const MAX_DOCUMENT_FILE_SIZE = 20 * 1024 * 1024;
 
 // Error messages thrown by validateFile. FieldFileUpload maps these to
 // translated strings.
