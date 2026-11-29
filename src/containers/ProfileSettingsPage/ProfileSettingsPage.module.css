@@ -6,6 +6,11 @@
 .content {
   width: calc(100% - 48px);
   margin: 12px 24px 24px 24px;
+  /* This is a grid item of LayoutSingleColumn's main, and grid items default to
+     min-width: auto - so a long unbreakable line (e.g. an uploaded file named
+     with a UUID) would stretch the whole page past the phone's width instead
+     of letting the file name truncate with an ellipsis. */
+  min-width: 0;
 
   @media (--viewportMedium) {
     max-width: 565px;
