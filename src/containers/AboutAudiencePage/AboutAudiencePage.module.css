@@ -1281,3 +1281,344 @@
     font-size: 9px;
   }
 }
+
+
+/* COMPANY SUBSCRIPTIONS */
+
+.pricingSection {
+  padding: 58px max(4vw, calc((100vw - 1430px) / 2)) 52px;
+  background: #fff;
+}
+
+.pricingHeader {
+  max-width: 760px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.pricingHeader .sectionEyebrow {
+  margin-bottom: 10px;
+}
+
+.pricingHeader h2,
+.badgeIntro h2 {
+  margin: 0 0 12px;
+  color: var(--navy);
+  font-size: clamp(25px, 2.8vw, 35px);
+  font-weight: 850;
+  line-height: 1.18;
+}
+
+.pricingHeader p,
+.badgeIntro p {
+  margin: 0;
+  color: #5b6b85;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.pricingGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 18px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.pricingCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 25px 22px 22px;
+  border: 1px solid #e2e9f4;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(13, 32, 75, .055);
+}
+
+.pricingCardFeatured {
+  border: 2px solid var(--blue);
+  box-shadow: 0 12px 30px rgba(7, 85, 245, .12);
+}
+
+.pricingPopular {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: .5px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.pricingPlanTop h3 {
+  margin: 0 0 7px;
+  color: var(--navy);
+  font-size: 19px;
+  font-weight: 850;
+}
+
+.pricingPlanTop p {
+  min-height: 42px;
+  margin: 0;
+  color: #65728a;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.pricingPrice {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  padding: 18px 0 13px;
+}
+
+.pricingPrice strong {
+  color: var(--navy);
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.pricingPrice span {
+  color: #718098;
+  font-size: 11px;
+}
+
+.pricingCommission {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 13px;
+  border-radius: 8px;
+  background: #edf4ff;
+}
+
+.pricingCommission span {
+  color: #344563;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.pricingCommission strong {
+  color: var(--blue);
+  font-size: 23px;
+  font-weight: 900;
+}
+
+.pricingFeatureTitle {
+  margin: 19px 0 11px;
+  color: var(--navy);
+  font-size: 11px;
+  font-weight: 850;
+}
+
+.pricingFeatureList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.pricingFeatureList li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #52617a;
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.pricingFeatureList li svg {
+  flex: 0 0 auto;
+  color: var(--blue);
+}
+
+.pricingNote {
+  max-width: 920px;
+  margin: 23px auto 0;
+  color: #718098;
+  text-align: center;
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+/* TECHNICIAN REPUTATION BADGES */
+
+.badgeSection {
+  padding: 58px max(4vw, calc((100vw - 1430px) / 2)) 52px;
+  background: #f0f6ff;
+}
+
+.badgeIntro {
+  max-width: 760px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.badgeIntro .sectionEyebrow {
+  margin-bottom: 10px;
+}
+
+.badgeGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 18px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.badgeCard {
+  min-width: 0;
+  padding: 25px 22px 22px;
+  border: 1px solid #e2e9f4;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(13, 32, 75, .055);
+}
+
+.badgeIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 15px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+}
+
+.badgeCardBronze .badgeIcon {
+  border-color: #d3a16d;
+  background: #f7eadc;
+  color: #94602d;
+}
+
+.badgeCardGold .badgeIcon {
+  border-color: #e7c55e;
+  background: #fff5cf;
+  color: #a87913;
+}
+
+.badgeCardPremium .badgeIcon {
+  border-color: #9dbcf5;
+  background: #eaf2ff;
+  color: var(--blue);
+}
+
+.badgeCard h3 {
+  margin: 0 0 4px;
+  color: var(--navy);
+  font-size: 21px;
+  font-weight: 900;
+}
+
+.badgeLabel {
+  display: block;
+  margin-bottom: 11px;
+  color: var(--blue);
+  font-size: 11px;
+}
+
+.badgeCard p {
+  min-height: 53px;
+  margin: 0 0 15px;
+  color: #5b6b85;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.badgeCriteria {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 0 0;
+  margin: 0;
+  border-top: 1px solid #edf0f5;
+  list-style: none;
+}
+
+.badgeCriteria li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #344563;
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.badgeCriteria li svg {
+  flex: 0 0 auto;
+  color: var(--blue);
+}
+
+.badgeFootnote {
+  max-width: 920px;
+  margin: 23px auto 0;
+  color: #718098;
+  text-align: center;
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .pricingSection,
+  .badgeSection {
+    padding: 46px 25px;
+  }
+
+  .pricingGrid,
+  .badgeGrid {
+    gap: 12px;
+  }
+
+  .pricingCard,
+  .badgeCard {
+    padding: 22px 16px 18px;
+  }
+}
+
+@media (max-width: 700px) {
+  .pricingSection,
+  .badgeSection {
+    padding: 40px 17px;
+  }
+
+  .pricingHeader,
+  .badgeIntro {
+    margin-bottom: 24px;
+  }
+
+  .pricingGrid,
+  .badgeGrid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+    max-width: 440px;
+  }
+
+  .pricingPlanTop p,
+  .badgeCard p {
+    min-height: 0;
+  }
+
+  .pricingCard,
+  .badgeCard {
+    padding: 23px 20px;
+  }
+
+  .pricingPopular {
+    font-size: 8px;
+  }
+}
+
