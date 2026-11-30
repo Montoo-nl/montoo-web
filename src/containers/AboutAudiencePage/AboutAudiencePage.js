@@ -321,6 +321,178 @@ const ProfilePreview = ({ audience }) => (
   </div>
 );
 
+
+
+const CompanySubscriptionSection = () => {
+  const plans = [
+    {
+      name: 'Starter',
+      price: '49',
+      commission: '8%',
+      description: 'Voor bedrijven die af en toe extra vakmensen nodig hebben.',
+      featured: false,
+    },
+    {
+      name: 'Professional',
+      price: '99',
+      commission: '6%',
+      description: 'Voor bedrijven die regelmatig met zelfstandige monteurs werken.',
+      featured: true,
+    },
+    {
+      name: 'Premium',
+      price: '199',
+      commission: '4%',
+      description: 'Voor bedrijven die Montoo structureel inzetten voor hun planning.',
+      featured: false,
+    },
+  ];
+
+  const sharedFeatures = [
+    'Opdrachten plaatsen en beheren',
+    'Monteurs en profielen bekijken',
+    'Certificaten, reviews en portfolio vergelijken',
+    'Reagerende monteurs met elkaar vergelijken',
+    'Betalingen via de Montoo-betaalstroom',
+  ];
+
+  return (
+    <section className={css.pricingSection} id="abonnementen">
+      <div className={css.pricingHeader}>
+        <span className={css.sectionEyebrow}>MONTOO ABONNEMENTEN VOOR BEDRIJVEN</span>
+        <h2>Kies het abonnement dat bij jouw bedrijf past</h2>
+        <p>
+          Alle abonnementen geven toegang tot de basisfuncties van Montoo. Kies het
+          maandbedrag en commissiepercentage dat past bij jouw bedrijfsactiviteiten.
+        </p>
+      </div>
+
+      <div className={css.pricingGrid}>
+        {plans.map(plan => (
+          <article
+            className={`${css.pricingCard} ${plan.featured ? css.pricingCardFeatured : ''}`}
+            key={plan.name}
+          >
+            {plan.featured && <span className={css.pricingPopular}>MEEST GEKOZEN</span>}
+            <div className={css.pricingPlanTop}>
+              <h3>{plan.name}</h3>
+              <p>{plan.description}</p>
+            </div>
+            <div className={css.pricingPrice}>
+              <strong>€{plan.price}</strong>
+              <span> / maand</span>
+            </div>
+            <div className={css.pricingCommission}>
+              <span>Commissie per opdracht</span>
+              <strong>{plan.commission}</strong>
+            </div>
+            <div className={css.pricingFeatureTitle}>Inbegrepen bij ieder abonnement</div>
+            <ul className={css.pricingFeatureList}>
+              {sharedFeatures.map(feature => (
+                <li key={feature}>
+                  <Icon name="check" size={16} />
+                  <span>{feature}</span>
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+
+      <p className={css.pricingNote}>
+        De commissie komt boven op de afgesproken klusprijs en wordt aan het bedrijf
+        berekend over de arbeidsvergoeding. Materialen en apparatuur tellen niet mee.
+        Alle genoemde bedragen en percentages zijn exclusief btw. De daadwerkelijke
+        abonnementen en commissies moeten vóór livegang aan de betaalinstellingen van
+        Montoo worden gekoppeld.
+      </p>
+    </section>
+  );
+};
+
+const TechnicianBadgeSection = () => {
+  const levels = [
+    {
+      name: 'Brons',
+      label: 'Gecontroleerd profiel',
+      description: 'De basis op orde. Bedrijven zien dat jouw profiel en gegevens zijn gecontroleerd.',
+      criteria: [
+        'Profiel volledig ingevuld',
+        'Contactgegevens en identiteit gecontroleerd',
+        'Vereiste certificaten door Montoo goedgekeurd',
+      ],
+      className: css.badgeCardBronze,
+      icon: 'certificate',
+    },
+    {
+      name: 'Goud',
+      label: 'Betrouwbare vakman',
+      description: 'Je hebt aantoonbare ervaring opgebouwd en goede ervaringen bij opdrachtgevers.',
+      criteria: [
+        'Minimaal 15 succesvol afgeronde opdrachten',
+        'Goede beoordelingen van opdrachtgevers',
+        'Geldige en goedgekeurde vereiste certificaten',
+      ],
+      className: css.badgeCardGold,
+      icon: 'starBadge',
+    },
+    {
+      name: 'Premium',
+      label: 'Ervaren topmonteur',
+      description: 'Je laat structureel zien dat bedrijven op jouw vakmanschap en communicatie kunnen rekenen.',
+      criteria: [
+        'Minimaal 40 succesvol afgeronde opdrachten',
+        'Uitstekende beoordelingen van opdrachtgevers',
+        'Geldige certificaten en betrouwbare communicatie',
+      ],
+      className: css.badgeCardPremium,
+      icon: 'star',
+    },
+  ];
+
+  return (
+    <section className={css.badgeSection} id="montoo-badges">
+      <div className={css.badgeIntro}>
+        <span className={css.sectionEyebrow}>BOUW AAN JOUW MONTOO-REPUTATIE</span>
+        <h2>Laat zien wat je waard bent</h2>
+        <p>
+          Met iedere succesvol afgeronde opdracht bouw je aan je reputatie. Verdien
+          een Brons-, Goud- of Premium-badge op basis van je ervaring, beoordelingen
+          en gecontroleerde certificaten.
+        </p>
+      </div>
+
+      <div className={css.badgeGrid}>
+        {levels.map(level => (
+          <article className={`${css.badgeCard} ${level.className}`} key={level.name}>
+            <div className={css.badgeIcon}>
+              <Icon name={level.icon} size={29} />
+            </div>
+            <h3>{level.name}</h3>
+            <strong className={css.badgeLabel}>{level.label}</strong>
+            <p>{level.description}</p>
+            <ul className={css.badgeCriteria}>
+              {level.criteria.map(item => (
+                <li key={item}>
+                  <Icon name="check" size={15} />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+
+      <p className={css.badgeFootnote}>
+        Een Montoo-badge is gratis en kan niet worden gekocht. Montoo kent badges toe
+        op basis van gecontroleerde profielgegevens, afgeronde opdrachten en reviews.
+        De automatische beoordeling en toekenning worden gefaseerd technisch ingericht.
+      </p>
+    </section>
+  );
+};
+
+
 const AboutAudiencePage = () => {
   const [audience, setAudience] = useState('company');
   const data = audience === 'company' ? company : technician;
@@ -461,6 +633,9 @@ const AboutAudiencePage = () => {
           ))}
         </div>
       </section>
+
+      {/* BUSINESS SUBSCRIPTIONS OR TECHNICIAN REPUTATION BADGES */}
+      {audience === 'company' ? <CompanySubscriptionSection /> : <TechnicianBadgeSection />}
 
       {/* FINAL CTA */}
       <section className={css.cta}>
